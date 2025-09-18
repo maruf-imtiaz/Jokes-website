@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random jokes</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html, body{
+            background-color: rgb(53, 52, 52);
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            overflow-x: hidden;
+        }
+        h1{
+            text-align: center;
+            text-decoration: underline;
+            color: black;
+            text-shadow: 1px 1px 5px black;
+        }
+        p{
+            text-align: center;
+            font-size: 18px;
+            margin-top: 5%;
+        }
+        #btn{
+            width: 20vh;
+            margin: auto;
+            margin-top: 2vh;
+            padding-top: 1.5vh;
+            padding-bottom: 1.5vh;
+            padding-left: 5vh;
+            padding-right: 5vh;
+            border: none;
+            border-radius: 7px;            
+            color: white;  
+            box-shadow: 1px 1px 2px black;
+            background: linear-gradient(135deg, black, rgb(109, 109, 109));
+        }
+        /*#btn:hover{
+            color: black;  
+            box-shadow: 1px 1px 2px rgb(0, 0, 0);
+            background: linear-gradient(135deg, rgb(109, 109, 109), white);
+        }*/
+        #btn:active{
+            transform: scale(0.95);
+            color: black;
+            background: linear-gradient(135deg, rgb(109, 109, 109), white);
+        }
+        #jokesBox{
+            margin: auto;
+            margin-top: 5vh;
+            padding-left: 2vh;
+            padding-right: 2vh;
+            padding-top: 1vh;
+            padding-bottom: 1vh;
+            width: 50%;
+            height: auto;
+            background: linear-gradient(135deg, rgb(3, 3, 3), rgb(53, 52, 52));
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to Fun Library</h1>
+    <p>"If u want to get jokes press the button."</p>
+    <button id="btn" onclick="showJokes()">Get Jokes</button>
+    <div id="jokesBox">"Your Jokes Will Appear Here."</div>
+    <script>
+        let jokes= [
+        "I told my girlfriend she drew her eyebrows too high. She seemed surprised.", "How do you make a tissue dance? Put a little boogie in it.", "President Lincoln was approached by a woman after a political speech… If you were my husband I would poison your tea. Lincoln replied...if you are my wife I’ll gladly drink it.", "Teacher: Kids, what does the chicken give you? Student: Meat! Teacher: Very good! Now what does the pig give you? Student: Bacon! Teacher: Great! And what does the fat cow give you? Student: Homework!", "My friend thinks he is smart. He told me an onion is the only food that makes you cry, so I threw a coconut at his face.", "Roses are red. Your blood is too. You look like a monkey And belong in a zoo. Do not worry, I will be there too. Not in the cage, But laughing at you.", `Whenever your ex says, "You'll never find someone like me," the answer to that is, "That's the point."`, `A child asked his father, "How were people born?" So his father said, "Adam and Eve made babies, then their babies became adults and made babies, and so on." The child then went to his mother, asked her the same question and she told him, "We were monkeys then we evolved to become like we are now." The child ran back to his father and said, "You lied to me!" His father replied, "No, your mom was talking about her side of the family."`, `Wife: "How would you describe me?" Husband: "ABCDEFGHIJK." Wife: "What does that mean?" Husband: "Adorable, beautiful, cute, delightful, elegant, fashionable, gorgeous, and hot." Wife: "Aw, thank you, but what about IJK?" Husband: "I'm just kidding!"`, `Girlfriend: "Am I pretty or ugly?" Boyfriend: "You're both." Girlfriend: "What do you mean?" Boyfriend: "You're pretty ugly."`, `Teacher: "If I gave you 2 cats and another 2 cats and another 2, how many would you have?" Johnny: "Seven." Teacher: "No, listen carefully... If I gave you two cats, and another two cats and another two, how many would you have?" Johnny: "Seven." Teacher: "Let me put it to you differently. If I gave you two apples, and another two apples and another two, how many would you have?" Johnny: "Six." Teacher: "Good. Now if I gave you two cats, and another two cats and another two, how many would you have?" Johnny: "Seven!" Teacher: "Johnny, where in the heck do you get seven from?!" Johnny: "Because I've already got a freaking cat!"`, `A science teacher tells his class, "Oxygen is a must for breathing and life. It was discovered in 1773." A blonde student responds, "Thank God I was born after 1773! Otherwise I would have died without it."`, `Mother: "Sweetie, make a Christmas wish." Girl: "I wish that Santa will send some clothes to those naked girls in papa's computer."`, "Q: What do computers eat for a snack? A: Microchips!"
+        ];
+        function showJokes(){
+            const randomIndex = Math.floor(Math.random()*jokes.length);
+            document.getElementById("jokesBox").innerText = jokes[randomIndex];
+        }
+    </script>
+</body>
+</html>
